@@ -1,0 +1,5 @@
+﻿Agente;Jogos;Vitorias;Taxa_vitoria_%;Classificacao_media;IC95;Sobrevivencia_media;Vs_base;Vs_base_IC95;Melhor_que_base;Pior_que_base
++prior_oficiais_raiz;40;1;2.5;5.15;0.61;602.5;0.02;1.01;18;22
+base;40;1;2.5;5.17;0.7;632.3;0.0;0.0;0;0
++prior_locais_raiz;40;0;0.0;6.09;0.68;467.2;-0.91;1.03;13;27
++prior_v3_raiz;40;0;0.0;6.38;0.76;444.3;-1.2;1.04;12;27

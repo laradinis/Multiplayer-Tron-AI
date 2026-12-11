@@ -1,0 +1,16 @@
+{
+  "configuration": {
+    "name": "FFPP_d10_n2400",
+    "max_depth": 10,
+    "max_nodes": 2400,
+    "scoring_mode": "lexicographic"
+  },
+  "current_results": {
+    "games_completed": 30,
+    "average_rank": 5.22,
+    "win_rate_percent": 26.67,
+    "average_survival": 991.5,
+    "average_decision_ms": 417.1
+  },
+  "note": "Melhor configuração provisória; só considerar final após todos os jogos."
+}

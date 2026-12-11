@@ -1,0 +1,6 @@
+﻿Agente;Jogos;Vitorias;Taxa_vitoria_%;Classificacao_media;IC95;Sobrevivencia_media;IC95_inf;IC95_sup
+t0.4 d3 k4 r30 minf;30;;;4.42;1.13;;3.33;5.6
+t0.4 d3 k4 r30 m60;30;;;5.17;0.78;;4.4;5.97
+t0.4 d7 k2 r30 m60;30;;;5.4;0.85;;4.57;6.27
+t0.4 d3 k4 r90 m60;30;;;6.03;0.88;;5.17;6.93
+t0.1 d5 k6 r60 m60;30;;;6.9;0.98;;5.93;7.88

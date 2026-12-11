@@ -1,0 +1,12 @@
+data/
+models/
+__pycache__/
+.vscode/
+*.zip
+results/jogos/
+*.pkl
+results/jogos_*/
+results/*_teste*
+.DS_Store
+__MACOSX/
+*GroupEvaluation*.xlsx

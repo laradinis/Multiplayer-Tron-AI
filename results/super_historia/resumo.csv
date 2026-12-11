@@ -1,0 +1,10 @@
+﻿Agente;Jogos;Vitorias;Taxa_vitoria_%;Classificacao_media;IC95;Sobrevivencia_media;Vs_base;Vs_base_IC95;Melhor_que_base;Pior_que_base;Tempo_medio_ms;Tempo_max_ms;Jogadas_acima_do_limite;Tipo
+Super v1;30;4;13.33;3.67;0.85;1419.4;0.53;1.14;15;12;15.9;185.1;0;
+Super;30;2;6.67;3.72;0.62;1431.3;0.48;1.14;15;13;13.4;280.5;0;
+Super Max 2;30;4;13.33;3.97;0.97;1400.6;0.23;1.4;14;14;53.7;986.7;0;
+base;30;3;10.0;4.2;0.85;1424.6;0.0;0.0;0;0;63.4;1056.7;0;
+Super Max 3;30;0;0.0;4.57;0.87;1326.0;-0.37;1.24;11;16;49.3;955.9;0;
+Flood Fill++;30;0;0.0;5.4;0.91;1072.8;;;;;50.6;180.9;0;adversário
+Rede B (oficiais);30;1;3.33;5.82;0.99;1042.3;;;;;30.9;263.4;0;adversário
+Voronoi rápido;30;0;0.0;6.33;0.7;877.9;;;;;57.8;202.5;0;adversário
+MCTS preenchimento;30;0;0.0;7.33;0.49;687.2;;;;;500.0;527.7;0;adversário

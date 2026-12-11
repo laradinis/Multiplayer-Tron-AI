@@ -1,0 +1,5 @@
+﻿Agente;Jogos;Vitorias;Taxa_vitoria_%;Classificacao_media;IC95;Sobrevivencia_media;IC95_inf;IC95_sup;c;rollout_depth;policy;limit;k;radius
+c0.5 d50 rs L150 k4 r60;30;;;4.72;0.87;;3.85;5.58;0.5;50;random_safe;150;4;60
+c1.0 d20 rs L20 k2 r30;30;;;4.92;0.89;;4.03;5.82;1.0;20;random_safe;20;2;30
+c1.4 d50 rs L150 k1 r30;30;;;4.97;0.75;;4.23;5.73;1.4;50;random_safe;150;1;30
+c1.0 d30 ff L150 k2 r60;30;;;5.48;0.73;;4.75;6.2;1.0;30;floodfill;150;2;60

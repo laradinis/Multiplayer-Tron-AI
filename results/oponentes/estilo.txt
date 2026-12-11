@@ -1,0 +1,37 @@
+﻿Dias analisados: 2026-11-24 a 2026-12-05
+equipa                       jogos  jogadas   fwd%   esq%   dir%  repete vira-vira
+MotoGPt                         80    84650   66.9   16.5   16.6    0.65       0.6
+MCP                             80    77749   68.2   15.9   15.9    0.63      0.58
+ihavenomouthbutimustscream      80    75272   42.4   28.8   28.8    0.39      0.64
+aarv_the_legacy                 80    74451   71.1   14.5   14.4    0.68      0.58
+Encurralados                    80    69417   70.5   14.7   14.8    0.72       0.7
+tron-labs                       80    69020   70.5   14.8   14.7    0.66      0.57
+TronGame                        80    63679   80.6    9.6    9.8    0.76      0.55
+the-gummy-bears                 72    62724   69.4   15.3   15.3    0.66      0.58
+TronAI                          80    62620   78.3   10.7   11.0    0.75      0.54
+carreta-furacao-ai              80    60091   73.9   13.0   13.0     0.7      0.56
+expired_licence                 80    58822   78.9   10.6   10.5    0.73      0.52
+Tronyaty                        80    58483   80.0   10.0   10.1    0.75      0.53
+por-definir-ia                  80    58057   73.2   13.3   13.6    0.66      0.55
+AAA                             72    54870   69.8   15.0   15.2    0.65      0.58
+overfit_squad                   80    53697   70.4   14.9   14.8    0.65      0.58
+PIN                             80    48661   85.3    7.2    7.5    0.79      0.42
+
+Primeiras 25 jogadas de cada jogo
+equipa                         fwd%   esq%   dir%  repete vira-vira
+AAA                            80.3    9.8    9.8    0.75      0.56
+Encurralados                   89.1    5.5    5.3    0.82      0.25
+MCP                            59.0   19.9   21.2     0.5      0.54
+MotoGPt                        65.1   17.6   17.4    0.51      0.44
+PIN                            87.5    6.7    5.8     0.8       0.4
+TronAI                         84.2    8.3    7.5    0.77      0.38
+TronGame                       85.7    8.2    6.2    0.81      0.64
+Tronyaty                       93.2    3.9    3.0    0.88      0.19
+aarv_the_legacy                84.3    8.7    7.0    0.77      0.45
+carreta-furacao-ai             87.2    5.9    6.9    0.81       0.2
+expired_licence                92.2    3.9    3.9    0.87      0.37
+ihavenomouthbutimustscream     80.2   10.8    9.1    0.77      0.53
+overfit_squad                  74.0   14.3   11.7    0.67      0.56
+por-definir-ia                 65.2   17.4   17.3     0.5       0.5
+the-gummy-bears                56.4   21.3   22.2    0.53      0.64
+tron-labs                      56.3   22.1   21.6    0.46      0.58

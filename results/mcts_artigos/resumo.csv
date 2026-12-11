@@ -1,0 +1,9 @@
+﻿Agente;Jogos;Vitorias;Taxa_vitoria_%;Classificacao_media;IC95;Sobrevivencia_media;Vs_base;Vs_base_IC95;Melhor_que_base;Pior_que_base
+base;40;1;2.5;6.33;1.05;490.9;0.0;0.0;0;0
++defensivo;40;1;2.5;6.42;1.03;488.6;-0.1;1.5;18;22
++egreedy;40;0;0.0;7.41;1.2;437.5;-1.09;1.66;17;23
++ucb1_tuned;40;0;0.0;7.79;1.18;406.3;-1.46;1.6;15;24
++corte_rollout10;40;0;0.0;8.16;1.03;370.1;-1.84;1.62;13;27
++corte_rollout5;40;0;0.0;10.34;1.05;229.6;-4.01;1.54;8;31
+PDE+PC;40;0;0.0;11.75;1.0;160.4;-5.42;1.44;5;34
++expansao_preditiva;40;0;0.0;12.14;0.74;122.5;-5.81;1.36;4;36

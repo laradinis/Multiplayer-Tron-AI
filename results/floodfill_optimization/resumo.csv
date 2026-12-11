@@ -1,0 +1,13 @@
+﻿Agente;Jogos;Vitorias;Taxa_vitoria_%;Classificacao_media;IC95;Sobrevivencia_media;Tempo_decisao_medio_ms;max_depth;max_nodes;scoring_mode;space_weight;future_space_weight;reachable_weight;components_penalty;dead_end_penalty;survival_weight;horizon_weight;leaf_depth_weight;branching_weight;forward_bias
+FFPP_d10_n2400;30;8;26.67;5.22;1.19;991.5;417.1;10;2400;lexicographic;;;;;;;;;;
+FFPP_weight_equilibrado;30;3;10.0;5.42;1.03;908.1;384.9;10;2400;weighted;1.0;1.0;1.0;1.0;1.0;1.0;1.0;1.0;1.0;0.0
+FFPP_weight_mobilidade;30;4;13.33;5.57;1.16;899.9;360.7;8;600;weighted;0.75;1.25;1.0;0.5;1.0;1.0;1.0;1.0;2.0;0.02
+FFPP_weight_futuro;30;3;10.0;6.05;1.42;907.6;381.6;8;2400;weighted;0.75;2.5;1.0;0.75;1.0;1.0;1.0;1.0;0.75;0.01
+FFPP_baseline;30;1;3.33;6.57;1.37;752.9;395.2;8;1200;lexicographic;;;;;;;;;;
+FFPP_weight_anti_beco;30;0;0.0;6.63;0.87;644.5;352.1;10;1200;weighted;1.0;1.0;0.75;1.5;2.5;1.5;1.5;1.0;0.75;0.0
+FFPP_d10_n1200;30;3;10.0;6.65;1.25;800.1;366.6;10;1200;lexicographic;;;;;;;;;;
+FFPP_d6_n600;30;3;10.0;6.88;1.24;709.5;353.1;6;600;lexicographic;;;;;;;;;;
+FFPP_weight_alcance;30;1;3.33;6.97;1.39;750.2;404.9;8;2400;weighted;1.0;1.0;2.5;0.75;1.0;1.0;1.0;0.75;0.75;0.01
+FFPP_d8_n2400;30;3;10.0;7.05;1.44;704.2;422.3;8;2400;lexicographic;;;;;;;;;;
+FFPP_weight_espaco;30;0;0.0;7.13;1.16;648.0;379.7;8;1200;weighted;2.0;1.5;1.0;0.5;1.0;0.75;0.5;0.5;0.5;0.02
+FFPP_weight_sobrevivencia;30;0;0.0;7.87;0.95;527.1;351.1;10;1200;weighted;0.75;0.75;1.0;1.0;2.0;2.0;1.5;1.5;0.75;0.02

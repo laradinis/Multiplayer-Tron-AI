@@ -1,0 +1,9 @@
+﻿Agente;Vitorias;Taxa_vitoria_%;Classificacao_media;IC95;Sobrevivencia_media;Ultimos_lugares;Taxa_ultimo_lugar_%
+Flood Fill+;18;36.0;2.4;0.46;1344.46;0;0.0
+Voronoi rápido;14;28.0;2.79;0.52;1173.08;0;0.0
+Flood Fill++;12;24.0;3.12;0.53;1158.22;0;0.0
+Flood Fill;3;6.0;4.35;0.53;801.5;1;2.0
+Minimax;0;0.0;4.81;0.37;617.2;0;0.0
+Neural Network;0;0.0;5.26;0.43;487.68;1;2.0
+BFS;0;0.0;5.33;0.37;457.04;2;4.0
+Random;0;0.0;7.94;0.09;62.52;49;98.0

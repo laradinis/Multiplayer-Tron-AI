@@ -1,0 +1,59 @@
+{
+ "adversarios": {
+  "Flood Fill++": [
+   "agents.analysis_agents",
+   "flood_fill_plus_plus_agent",
+   {}
+  ],
+  "MCTS preenchimento": [
+   "agents.mcts_agents",
+   "mcts_agent",
+   {
+    "c": 0.5,
+    "k": 2,
+    "limit": 60,
+    "policy": "preenchimento",
+    "radius": 30,
+    "rollout_depth": 20,
+    "tempo": 0.5
+   }
+  ],
+  "Rede B (oficiais)": [
+   "agents.net_agent",
+   "play_oficiais",
+   {}
+  ],
+  "Voronoi rápido": [
+   "agents.analysis_agents",
+   "voronoi_fast_agent",
+   {}
+  ]
+ },
+ "versoes": {
+  "Super": [
+   "agents.super_agent",
+   "play",
+   {}
+  ],
+  "Super Max 2": [
+   "agents.super_max",
+   "play_max2",
+   {}
+  ],
+  "Super Max 3": [
+   "agents.super_max",
+   "play_max3",
+   {}
+  ],
+  "Super v1": [
+   "agents.super_v1",
+   "play",
+   {}
+  ],
+  "base": [
+   "agents.super_max",
+   "play_max",
+   {}
+  ]
+ }
+}
